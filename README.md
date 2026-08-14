@@ -15,7 +15,6 @@ Audio signals in real-world applications often contain unwanted background noise
 <p align="center">
   <img src="app_preview.png" alt="Audio Filtering Application Interface" width="800"/>
 </p>
----
 
 ## Key Features
 
