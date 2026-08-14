@@ -72,6 +72,3 @@ Audio signals in real-world applications often contain unwanted background noise
 
 ---
 
-## License
-
-Distributed under the MIT License. See LICENSE for more information.
