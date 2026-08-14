@@ -64,11 +64,11 @@ Audio signals in real-world applications often contain unwanted background noise
 
 ## Team Members and Contributions
 
-| Member Name  Key Contributions |
-| :---  :--- |
+| Member Name | Key Contributions |
+| :--- | :--- |
 | Zayed Barzaiq | Designed main GUI structure, FFT/IFFT pipeline logic, and audio filtering algorithms. |
-| Mohamed Faheem | Implemented filter mask equations (LPF/HPF) and frequency domain visualization. |
-| Inshal Ahmed | Handled audio file importing, edge-case testing, and documentation. |
+| Mohamed Faheem | Implemented filter mask equations (LPF/HPF) and frequency domain visualization, and documentation |
+| Inshal Ahmed | Handled audio file importing, edge-case testing |
 
 ---
 
