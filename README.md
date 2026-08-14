@@ -10,14 +10,11 @@ Audio signals in real-world applications often contain unwanted background noise
 
 ---
 
-## Application Screenshots and Media
+## Application Screenshot and Media
 
-> Replace the image paths below with actual file paths or uploaded links in your repository (for example: assets/gui_preview.png).
-
-| Audio Waveform and FFT Spectrum | Filter Application and Output |
-| :---: | :---: |
-| ![Time vs Frequency Plot](assets/applicationss.png) |
-
+<p align="center">
+  <img src="assets/app_preview.png" alt="Audio Filtering Application Interface" width="800"/>
+</p>
 ---
 
 ## Key Features
